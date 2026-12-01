@@ -7,8 +7,8 @@
 | `index.html` | 사이트 전체 (HTML·CSS·JavaScript) |
 | `firestore.rules` | Firebase 데이터베이스 보안 규칙 |
 | `README.md` | 이 설명서 |
-| `presentation/jachimate_presentation.pdf` | 발표자료 (17장) |
-| `presentation/jachimate_presentation.pptx` | 발표자료 PowerPoint (17장, 발표자 노트 포함) |
+| `presentation/jachimate_presentation.pdf` | 발표자료 (19장) |
+| `presentation/jachimate_presentation.pptx` | 발표자료 PowerPoint (19장, 발표자 노트 포함) |
 
 ## 동작 방식
 
