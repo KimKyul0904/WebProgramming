@@ -9,6 +9,7 @@
 | `README.md` | 이 설명서 |
 | `presentation/jachimate_presentation.pdf` | 발표자료 (20장) |
 | `presentation/jachimate_presentation.pptx` | 발표자료 PowerPoint (20장, 발표자 노트 포함) |
+| `presentation/발표스크립트.txt` | 발표 스크립트 (20장 기준, 시연 포함 약 4~5분) |
 
 ## 동작 방식
 
